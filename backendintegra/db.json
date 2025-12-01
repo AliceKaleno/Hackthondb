@@ -1,0 +1,40 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "Exemplo Pessoa",
+      "email": "exemplo@email.com",
+      "senha": "123456"
+    },
+    {
+      "id": "beeb",
+      "nome": "Karoline",
+      "email": "krsg1@discente.ifpe.edu.br",
+      "senha": "123456"
+    },
+    {
+      "id": "a873",
+      "nome": "Karoline",
+      "email": "krsg1@discente.ifpe.edu.br",
+      "senha": "123456"
+    },
+    {
+      "id": "8d14",
+      "nome": "jose",
+      "email": "jose123@discente.ifpe.edu.br",
+      "senha": "12345678"
+    },
+    {
+      "id": "6d0d",
+      "nome": "teste22",
+      "email": "teste@discente.ifpe.edu.br",
+      "senha": "1234567890"
+    },
+    {
+      "id": "af24",
+      "nome": "teste23",
+      "email": "teste@discente.ifpe.edu.br",
+      "senha": "1234567890"
+    }
+  ]
+}
